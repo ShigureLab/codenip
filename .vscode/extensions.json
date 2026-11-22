@@ -3,7 +3,7 @@
     "ms-python.python",
     "astral-sh.ty",
     "charliermarsh.ruff",
-    "esbenp.prettier-vscode",
+    "oxc.oxc-vscode",
     "EditorConfig.EditorConfig",
     "aaron-bond.better-comments",
     "usernamehw.errorlens",

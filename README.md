@@ -1,16 +1,16 @@
-# Python lib starter
+# Codenip
 
-Just a template for quickly creating a python library.
+Codenip is a review skill for code, tests, and documentation across languages. Each rule names the evidence for a finding and shows an example worth keeping. The rule index identifies checks specific to a language or file format.
 
-<p align="center">
-   <a href="https://python.org/" target="_blank"><img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/moelib?logo=python&style=flat-square"></a>
-   <a href="https://pypi.org/project/moelib/" target="_blank"><img src="https://img.shields.io/pypi/v/moelib?style=flat-square" alt="pypi"></a>
-   <a href="https://pypi.org/project/moelib/" target="_blank"><img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/moelib?style=flat-square"></a>
-   <a href="LICENSE"><img alt="LICENSE" src="https://img.shields.io/github/license/ShigureLab/moelib?style=flat-square"></a>
-   <br/>
-   <a href="https://github.com/astral-sh/uv"><img alt="uv" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json&style=flat-square"></a>
-   <a href="https://github.com/astral-sh/ruff"><img alt="ruff" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json&style=flat-square"></a>
-   <a href="https://gitmoji.dev"><img alt="Gitmoji" src="https://img.shields.io/badge/gitmoji-%20😜%20😍-FFDD67?style=flat-square"></a>
-</p>
+## Use the skill
 
-Before the work starts, replace the `moelib` with the name of your library.
+To use Codenip in this checkout, point your reviewer at the skill entry point. To install it elsewhere, copy the entire `skills/codenip/` directory into your host's skills directory so the rule pages travel with it. [Codenip skill entry point](skills/codenip/SKILL.md)
+
+The coordinator selects the rules, dispatches one dedicated lightweight subagent per rule and scope, and collects findings and coverage gaps. Choose a fast, efficient model such as `gpt-6-luna` or `deepseek-flash-4.1-1017` from those available on the host.
+
+Codex discovers two maintainer skills under `.agents/skills/`. One extracts candidate rules from an upstream guide. The other defines the evidence and counterexamples a new rule needs. [Extract rules](.agents/skills/extract-codenip-rules/SKILL.md) · [Author rules](.agents/skills/author-codenip-rules/SKILL.md)
+
+For example, ask your reviewer to check a diff or audit one rule.
+
+- “Use Codenip to review this diff for refactoring opportunities.”
+- “Audit the dataset package against REF001. Identify the existing operation that could replace each repeated block.”

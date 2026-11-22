@@ -1,5 +1,5 @@
 ---
-id: PY007
+id: PY006
 ---
 
 # Compare a required value in the assertion condition

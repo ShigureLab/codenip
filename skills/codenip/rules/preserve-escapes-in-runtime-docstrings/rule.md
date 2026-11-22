@@ -1,5 +1,5 @@
 ---
-id: PY006
+id: PY005
 ---
 
 # Preserve markup escapes in runtime docstrings

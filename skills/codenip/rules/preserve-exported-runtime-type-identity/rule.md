@@ -1,5 +1,5 @@
 ---
-id: PY005
+id: PY004
 ---
 
 # Preserve the runtime identity of a type exposed for typing

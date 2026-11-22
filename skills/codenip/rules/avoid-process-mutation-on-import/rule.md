@@ -1,5 +1,5 @@
 ---
-id: PY003
+id: PY002
 ---
 
 # Move process-wide setup out of library imports

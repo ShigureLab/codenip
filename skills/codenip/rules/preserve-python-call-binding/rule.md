@@ -1,5 +1,5 @@
 ---
-id: PY004
+id: PY003
 ---
 
 # Preserve parameter kinds when forwarding a bound call

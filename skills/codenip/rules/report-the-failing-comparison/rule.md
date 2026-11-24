@@ -1,5 +1,5 @@
 ---
-id: TST011
+id: TST010
 ---
 
 # Preserve mismatch details in a test assertion
